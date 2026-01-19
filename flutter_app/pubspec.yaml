@@ -21,6 +21,12 @@ dependencies:
   
   # Utilities
   intl: ^0.18.1
+  
+  # WebSocket
+  web_socket_channel: ^2.4.0
+
+  # Local cache
+  shared_preferences: ^2.2.3
 
 dev_dependencies:
   flutter_test:

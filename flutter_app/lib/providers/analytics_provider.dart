@@ -1,9 +1,6 @@
 import 'package:flutter/foundation.dart';
-import '../services/api_service.dart';
 
 class AnalyticsProvider with ChangeNotifier {
-  final ApiService _apiService = ApiService();
-  
   Map<String, dynamic>? _overview;
   Map<String, dynamic>? _trends;
   Map<String, dynamic>? _sentiment;
